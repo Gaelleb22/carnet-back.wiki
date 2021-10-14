@@ -11,7 +11,7 @@ encore des images
 **du texte en italique*
 
 Une liste
-. élément
-. de
-. la
-. liste
+* élément
+* de
+* la
+* liste
